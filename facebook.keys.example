@@ -1,0 +1,2 @@
+export FACEBOOK_USER_TOKEN="your-user-token-here"
+export FACEBOOK_ACCESS_TOKEN="your-page-access-token-here"
